@@ -8,7 +8,7 @@
 ## Quality Control Lead
 - [Marty Macandog](https://www.openstreetmap.org/user/Marty%20Macandog)
 ## Current Team Members
-- [Heidi_Baum](https://www.openstreetmap.org/user/Heidi_Baum)
+- [Heidi_Baum_Lyft](https://www.openstreetmap.org/user/Heidi_Baum_Lyft)
 - [Reemal](https://www.openstreetmap.org/user/Reemal)
 - [sdelgerbayar](https://www.openstreetmap.org/user/sdelgerbayar)
 - [cdruck](https://www.openstreetmap.org/user/cdruck)
