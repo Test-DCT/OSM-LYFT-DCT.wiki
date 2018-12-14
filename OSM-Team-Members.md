@@ -8,7 +8,7 @@
 ## Quality Control Lead
 - [Marty Macandog](https://www.openstreetmap.org/user/Marty%20Macandog)
 ## Current Team Members
-- [Heidi_Baum_Lyft](https://www.openstreetmap.org/user/Heidi_Baum_Lyft)
+- [Heidi_Baum](https://www.openstreetmap.org/user/Heidi_Baum)
 - [Reemal](https://www.openstreetmap.org/user/Reemal)
 - [sdelgerbayar](https://www.openstreetmap.org/user/sdelgerbayar)
 - [cdruck](https://www.openstreetmap.org/user/cdruck)
@@ -20,6 +20,9 @@
 - [ragingtoro](https://www.openstreetmap.org/user/ragingtoro)
 - [mtri1](https://www.openstreetmap.org/user/mtri1)
 - [Fikadu Balcha](https://www.openstreetmap.org/user/Fikadu%20Balcha)
+- [Anu Zade](https://www.openstreetmap.org/user/Anu%20Zade)
+- [jklyft](https://www.openstreetmap.org/user/jklyft)
+- [pberzins](https://www.openstreetmap.org/user/pberzins)
 ## Past Team Members
 - [MeghanKNg](https://www.openstreetmap.org/user/MeghanKNg)
 - [Lukas A](https://www.openstreetmap.org/user/Lukas%20A)
