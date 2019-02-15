@@ -18,7 +18,6 @@
 - [zmoore_lyft](https://www.openstreetmap.org/user/zmoore_lyft)
 - [LennyPak](https://www.openstreetmap.org/user/LennyPak)
 - [ragingtoro](https://www.openstreetmap.org/user/ragingtoro)
-- [mtri1](https://www.openstreetmap.org/user/mtri1)
 - [Fikadu Balcha](https://www.openstreetmap.org/user/Fikadu%20Balcha)
 - [Anu Zade](https://www.openstreetmap.org/user/Anu%20Zade)
 - [jklyft](https://www.openstreetmap.org/user/jklyft)
@@ -35,3 +34,4 @@
 - [Francis K](https://www.openstreetmap.org/user/Francis%20K)
 - [Seyfu Lakew](https://www.openstreetmap.org/user/Seyfu%20Lakew)
 - [Allie Moore](https://www.openstreetmap.org/user/Allie%20Moore)
+- [mtri1](https://www.openstreetmap.org/user/mtri1)
