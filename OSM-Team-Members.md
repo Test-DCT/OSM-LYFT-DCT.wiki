@@ -2,7 +2,7 @@
 ## Team Lead
 - [SpencerJaquish](https://www.openstreetmap.org/user/SpencerJaquish)
 ## Training Lead
-- [avelex](https://www.openstreetmap.org/user/avelex)
+- [avelex_lyft](https://www.openstreetmap.org/user/avelex_lyft)
 ## Policy Lead
 - [aibsen](https://www.openstreetmap.org/user/aibsen)
 ## Quality Control Lead
@@ -23,6 +23,7 @@
 - [Anu Zade](https://www.openstreetmap.org/user/Anu%20Zade)
 - [jklyft](https://www.openstreetmap.org/user/jklyft)
 - [pberzins](https://www.openstreetmap.org/user/pberzins)
+- [lrw2](https://www.openstreetmap.org/user/lrw2)
 ## Past Team Members
 - [MeghanKNg](https://www.openstreetmap.org/user/MeghanKNg)
 - [Lukas A](https://www.openstreetmap.org/user/Lukas%20A)
