@@ -21,7 +21,6 @@
 - [Fikadu Balcha](https://www.openstreetmap.org/user/Fikadu%20Balcha)
 - [Anu Zade](https://www.openstreetmap.org/user/Anu%20Zade)
 - [jklyft](https://www.openstreetmap.org/user/jklyft)
-- [pberzins](https://www.openstreetmap.org/user/pberzins)
 - [lrw2](https://www.openstreetmap.org/user/lrw2)
 - [Lukas A](https://www.openstreetmap.org/user/Lukas%20A)
 - [TMunoz](https://www.openstreetmap.org/user/TMunoz)
@@ -35,3 +34,4 @@
 - [Asawari](https://www.openstreetmap.org/user/Asawari)
 - [Francis K](https://www.openstreetmap.org/user/Francis%20K)
 - [mtri1](https://www.openstreetmap.org/user/mtri1)
+- [pberzins](https://www.openstreetmap.org/user/pberzins)
