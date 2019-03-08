@@ -77,7 +77,7 @@
 ### Traffic Calming
 - traffic_calming = *
 ### Sloped Curb
-- herb = lowered
+- kerb = lowered
 ### Traffic Signal
 - highway = traffic_signal
 - traffic_signals:direction = *
