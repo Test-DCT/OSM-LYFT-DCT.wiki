@@ -24,7 +24,7 @@
 - [abaker_lyft](https://www.openstreetmap.org/user/abaker_lyft)
 - [justin0206](https://www.openstreetmap.org/user/justtin0206)
 - [jdoppelhammer](https://www.openstreetmap.org/user/jdoppelhammer)
-- [MattChoi_Lyft]((https://www.openstreetmap.org/user/MattChoi_Lyft)
+- [MattChoi_Lyft](https://www.openstreetmap.org/user/MattChoi_Lyft)
 - [ccaviness](https://www.openstreetmap.org/user/ccaviness)
 - [OttoBisno](https://www.openstreetmap.org/user/OttoBisno)
 - [pscrimshaw](https://www.openstreetmap.org/user/pscrimshaw)
