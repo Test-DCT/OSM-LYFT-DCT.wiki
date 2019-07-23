@@ -34,6 +34,7 @@
 - [Foreveryoung](https://www.openstreetmap.org/user/Foreveryoung)
 - [Ftannu](https://www.openstreetmap.org/user/Ftannu) 
 - [jessepearson](https://www.openstreetmap.org/user/jessepearson)
+- [Etablit](https://www.openstreetmap.org/user/Etablit)
 ## Past Team Members
 - [MeghanKNg](https://www.openstreetmap.org/user/MeghanKNg)
 - [Kendra R](https://www.openstreetmap.org/user/Kendra%20R)
