@@ -26,7 +26,7 @@
 - [chsimeona](https://www.openstreetmap.org/user/chsimeona)
 - [SailorSaturn](https://www.openstreetmap.org/user/SailorSaturn)
 - [CKreinbring](https://www.openstreetmap.org/user/CKreinbring)
-- [Foreveryoung](https://www.openstreetmap.org/user/Foreveryoung)
+- [Foreveryoung_Lyft](https://www.openstreetmap.org/user/Foreveryoung_Lyft)
 - [Ftannu](https://www.openstreetmap.org/user/Ftannu) 
 - [jessepearson](https://www.openstreetmap.org/user/jessepearson)
 - [Etablit](https://www.openstreetmap.org/user/Etablit)
