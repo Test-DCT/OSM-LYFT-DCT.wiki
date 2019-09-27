@@ -6,7 +6,7 @@
 ## Policy Lead
 - [najohns](https://www.openstreetmap.org/user/najohns)
 ## Map Release Lead
-- [aibsen](https://www.openstreetmap.org/user/aibsen)
+- [adriennecowan_lyft](https://www.openstreetmap.org/user/adriennecowan_lyft)
 ## Quality Control Lead
 - [ahyunh_lyft](https://www.openstreetmap.org/user/ahyunh_lyft)
 ## Current Team Members
