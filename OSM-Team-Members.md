@@ -1,12 +1,12 @@
 # Lyft Mapping Team OSM ID’s
-## Team Lead
+## OSM Team Leads
 - [SpencerJaquish](https://www.openstreetmap.org/user/SpencerJaquish)
 - [lrw2_lyft](https://www.openstreetmap.org/user/lrw2_lyft)
 ## Training Lead
 - [ggando_lyft](https://www.openstreetmap.org/user/ggando_lyft)
 ## Policy Lead
 - [najohns](https://www.openstreetmap.org/user/najohns)
-## Map Release Lead
+## Map Release Leads
 - [adriennecowan_lyft](https://www.openstreetmap.org/user/adriennecowan_lyft)
 - [jessepearson_lyft](https://www.openstreetmap.org/user/jessepearson_lyft)
 - [OttoBisno](https://www.openstreetmap.org/user/OttoBisno)
