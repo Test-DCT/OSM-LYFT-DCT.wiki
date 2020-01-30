@@ -11,7 +11,6 @@
 - [ahyunh_lyft](https://www.openstreetmap.org/user/ahyunh_lyft)
 ## Current Team Members
 - [Reemal_lyft](https://www.openstreetmap.org/user/Reemal_lyft)
-- [zmoore_lyft](https://www.openstreetmap.org/user/zmoore_lyft)
 - [LennyPak_lyft](https://www.openstreetmap.org/user/LennyPak_lyft)
 - [Anu_lyft](https://www.openstreetmap.org/user/Anu_lyft)
 - [lrw2_lyft](https://www.openstreetmap.org/user/lrw2_lyft)
@@ -37,7 +36,6 @@
 - [rserezo_lyft](https://www.openstreetmap.org/user/rserezo_lyft)
 - [tmerrill_lyft](https://www.openstreetmap.org/user/tmerrill_lyft)
 - [TWilliamson_lyft](https://www.openstreetmap.org/user/TWilliamson_lyft)
-- [xliu_lyft](https://www.openstreetmap.org/user/xliu_lyft)
 
 ## Past Team Members
 - [MeghanKNg](https://www.openstreetmap.org/user/MeghanKNg)
@@ -62,3 +60,5 @@
 - [MattChoi_Lyft](https://www.openstreetmap.org/user/MattChoi_Lyft)
 - [avelex_lyft](https://www.openstreetmap.org/user/avelex_lyft)
 - [SailorSaturn_lyft](https://www.openstreetmap.org/user/SailorSaturn_lyft)
+- [xliu_lyft](https://www.openstreetmap.org/user/xliu_lyft)
+- [zmoore_lyft](https://www.openstreetmap.org/user/zmoore_lyft)
