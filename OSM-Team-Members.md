@@ -6,13 +6,12 @@
 - [ggando_lyft](https://www.openstreetmap.org/user/ggando_lyft)
 ## Policy Lead
 - [najohns](https://www.openstreetmap.org/user/najohns)
-## Map Release Leads
-- [adriennecowan_lyft](https://www.openstreetmap.org/user/adriennecowan_lyft)
-- [jessepearson_lyft](https://www.openstreetmap.org/user/jessepearson_lyft)
-- [OttoBisno](https://www.openstreetmap.org/user/OttoBisno)
 ## Quality Control Lead
 - [ahyunh_lyft](https://www.openstreetmap.org/user/ahyunh_lyft)
 ## Current Team Members
+- [adriennecowan_lyft](https://www.openstreetmap.org/user/adriennecowan_lyft)
+- [jessepearson_lyft](https://www.openstreetmap.org/user/jessepearson_lyft)
+- [OttoBisno](https://www.openstreetmap.org/user/OttoBisno)
 - [Reemal_lyft](https://www.openstreetmap.org/user/Reemal_lyft)
 - [LennyPak_lyft](https://www.openstreetmap.org/user/LennyPak_lyft)
 - [Anu_lyft](https://www.openstreetmap.org/user/Anu_lyft)
