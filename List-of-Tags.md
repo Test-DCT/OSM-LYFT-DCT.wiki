@@ -92,7 +92,7 @@
 - restriction = only_straight_on
 ### Exits & Destinations
 ### Node Tags
-- highway =motorway_junction
+- highway = motorway_junction
 - ref = *
 - noref = yes
 ### Way Tags
