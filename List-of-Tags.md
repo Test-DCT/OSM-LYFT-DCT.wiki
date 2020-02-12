@@ -81,5 +81,33 @@
 ### Traffic Signal
 - highway = traffic_signal
 - traffic_signals:direction = *
+### Turn Restrictions
+- type = restriction
+- restriction = no_right_turn 
+- restriction = no_left_turn
+- restriction = no_u_turn
+- restriction = no_straight_on
+- restriction = only_right_turn
+- restriction = only_left_turn
+- restriction = only_straight_on
+### Exits & Destinations
+- Node Tags
+- highway =motorway_junction
+- ref = *
+- noref = yes
+- Way Tags
+- highway = *_link
+- oneway = yes
+- oneway = no 
+- Note: Explicitly used when a link road is bi-directional
+- junction:ref = *
+- destination = *
+- destination:street = *
+- destination:street:to = *
+- destination:ref = *
+- destination:ref:to = *
+
+
+
 
 
