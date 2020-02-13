@@ -81,7 +81,8 @@
 ### Traffic Signal
 - highway = traffic_signal
 - traffic_signals:direction = *
-### Turn Restrictions
+
+## Turn Restrictions
 - type = restriction
 - restriction = no_right_turn 
 - restriction = no_left_turn
@@ -90,7 +91,8 @@
 - restriction = only_right_turn
 - restriction = only_left_turn
 - restriction = only_straight_on
-### Exits & Destinations
+
+## Freeway Exit & Destination Signs
 ### Node Tags
 - highway = motorway_junction
 - ref = *
