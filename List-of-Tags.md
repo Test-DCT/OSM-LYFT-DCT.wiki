@@ -99,7 +99,6 @@
 - highway = *_link
 - oneway = yes
 - oneway = no 
-- Note: Explicitly used when a link road is bi-directional
 - junction:ref = *
 - destination = *
 - destination:street = *
