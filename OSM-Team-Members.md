@@ -32,7 +32,7 @@
 - [rserezo_lyft](https://www.openstreetmap.org/user/rserezo_lyft)
 - [tmerrill_lyft](https://www.openstreetmap.org/user/tmerrill_lyft)
 - [TWilliamson_lyft](https://www.openstreetmap.org/user/TWilliamson_lyft)
-- [dlapo_lyft] (https://www.openstreetmap.org/user/dlapo_lyft)
+- [dlapo_lyft](https://www.openstreetmap.org/user/dlapo_lyft)
 - [nlitvinka_lyft](https://www.openstreetmap.org/user/nlitvinka_lyft)
 - [lisbet_k_lyft](https://www.openstreetmap.org/user/lisbet_k_lyft)
 - [technician_lyft](https://www.openstreetmap.org/user/technician_lyft)
