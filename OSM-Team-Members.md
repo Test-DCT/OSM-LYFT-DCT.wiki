@@ -33,12 +33,12 @@
 - [tmerrill_lyft](https://www.openstreetmap.org/user/tmerrill_lyft)
 - [TWilliamson_lyft](https://www.openstreetmap.org/user/TWilliamson_lyft)
 - [dlapo_lyft] (https://www.openstreetmap.org/user/dlapo_lyft)
-- [nlitvinka_lyft] (https://www.openstreetmap.org/user/nlitvinka_lyft)
-- [lisbet_k_lyft] (https://www.openstreetmap.org/user/lisbet_k_lyft)
-- [technician_lyft] (https://www.openstreetmap.org/user/technician_lyft)
-- [aburdukova_lyft] (https://www.openstreetmap.org/user/aburdukova_lyft)
-- [dkaratysh_lyft] (https://www.openstreetmap.org/user/dkaratysh_lyft)
-- [rdanouski_lyft] (https://www.openstreetmap.org/user/rdanouski_lyft)
+- [nlitvinka_lyft](https://www.openstreetmap.org/user/nlitvinka_lyft)
+- [lisbet_k_lyft](https://www.openstreetmap.org/user/lisbet_k_lyft)
+- [technician_lyft](https://www.openstreetmap.org/user/technician_lyft)
+- [aburdukova_lyft](https://www.openstreetmap.org/user/aburdukova_lyft)
+- [dkaratysh_lyft](https://www.openstreetmap.org/user/dkaratysh_lyft)
+- [rdanouski_lyft](https://www.openstreetmap.org/user/rdanouski_lyft)
 
 ## Past Team Members
 - [MeghanKNg](https://www.openstreetmap.org/user/MeghanKNg)
