@@ -39,6 +39,7 @@
 - [aburdukova_lyft](https://www.openstreetmap.org/user/aburdukova_lyft)
 - [dkaratysh_lyft](https://www.openstreetmap.org/user/dkaratysh_lyft)
 - [rdanouski_lyft](https://www.openstreetmap.org/user/rdanouski_lyft)
+- [A_Prokopova_lyft](https://www.openstreetmap.org/user/rdanouski_lyft/a_prokopova_lyft)
 
 ## Past Team Members
 - [MeghanKNg](https://www.openstreetmap.org/user/MeghanKNg)
