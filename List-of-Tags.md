@@ -1,5 +1,3 @@
-# List of Tags
-
 ## Lanes and Directionality
 
 ### Directionality
