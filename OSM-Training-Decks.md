@@ -15,3 +15,8 @@
 # OSM Feature Training Decks on a Subject 
 - [Exit & Destination Signs](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Exit%20%26%20Destination%20Signs.pdf) 
 - [Turn Restrictions](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Turn%20Restrictions%20.pdf) 
+
+# OSM Tool Training Decks 
+- [Basics of OSM iD Editor](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialspdfstools/Basics%20OSM%20iD%20Editor.pdf) 
+- [OSM Changeset Analyzer](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialspdfstools/OSM%20Changeset%20Analyzer%20.pdf) 
+- [MapRoulette](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialspdfstools/MapRoulette.pdf) 
