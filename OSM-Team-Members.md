@@ -3,11 +3,11 @@
 - [SpencerJaquish](https://www.openstreetmap.org/user/SpencerJaquish)
 - [lrw2_lyft](https://www.openstreetmap.org/user/lrw2_lyft)
 ## Training Lead
-- [ggando_lyft](https://www.openstreetmap.org/user/ggando_lyft)
+- [nlitvinka_lyft](https://www.openstreetmap.org/user/nlitvinka_lyft)
 ## Policy Lead
-- [najohns](https://www.openstreetmap.org/user/najohns)
+- [SiarheiKudrashou](https://www.openstreetmap.org/user/skudrashou_lyft)
 ## Quality Control Lead
-- [ahyunh_lyft](https://www.openstreetmap.org/user/ahyunh_lyft)
+- [dlapo_lyft](https://www.openstreetmap.org/user/dlapo_lyft)
 ## Current Team Members
 - [adriennecowan_lyft](https://www.openstreetmap.org/user/adriennecowan_lyft)
 - [jessepearson_lyft](https://www.openstreetmap.org/user/jessepearson_lyft)
