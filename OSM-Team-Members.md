@@ -17,7 +17,7 @@
 - [technician_lyft](https://www.openstreetmap.org/user/technician_lyft)
 - [dkaratysh_lyft](https://www.openstreetmap.org/user/dkaratysh_lyft)
 - [rdanouski_lyft](https://www.openstreetmap.org/user/rdanouski_lyft)
-- [A_Prokopova_lyft](https://www.openstreetmap.org/user/a_prokopova_lyft)
+- [A_Prokopova_lyft](https://www.openstreetmap.org/user/A_Prokopova_lyft)
 - [YuliyaShustava_lyft](https://www.openstreetmap.org/user/YuliyaShustava_lyft)
 - [pshalyt_lyft](https://www.openstreetmap.org/user/pshalyt_lyft)
 - [akakhno_lyft](https://www.openstreetmap.org/user/akakhno_lyft)
