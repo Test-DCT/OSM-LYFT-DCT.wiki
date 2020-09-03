@@ -1,7 +1,7 @@
 # Lyft Mapping Team OSM ID’s
 ## OSM Team Leads
-- [SpencerJaquish](https://www.openstreetmap.org/user/SpencerJaquish)
-- [lrw2_lyft](https://www.openstreetmap.org/user/lrw2_lyft)
+- [alexkaz](https://www.openstreetmap.org/user/alexkaz)
+- [aburdukova_lyft](https://www.openstreetmap.org/user/aburdukova_lyft/)
 ## Training Lead
 - [nlitvinka_lyft](https://www.openstreetmap.org/user/nlitvinka_lyft)
 ## Policy Lead
@@ -12,8 +12,18 @@
 - [adriennecowan_lyft](https://www.openstreetmap.org/user/adriennecowan_lyft)
 - [jessepearson_lyft](https://www.openstreetmap.org/user/jessepearson_lyft)
 - [OttoBisno](https://www.openstreetmap.org/user/OttoBisno)
-- [Reemal_lyft](https://www.openstreetmap.org/user/Reemal_lyft)
 - [LennyPak_lyft](https://www.openstreetmap.org/user/LennyPak_lyft)
+- [lisbet_k_lyft](https://www.openstreetmap.org/user/lisbet_k_lyft)
+- [technician_lyft](https://www.openstreetmap.org/user/technician_lyft)
+- [dkaratysh_lyft](https://www.openstreetmap.org/user/dkaratysh_lyft)
+- [rdanouski_lyft](https://www.openstreetmap.org/user/rdanouski_lyft)
+- [A_Prokopova_lyft](https://www.openstreetmap.org/user/rdanouski_lyft/a_prokopova_lyft)
+
+
+## Past Team Members
+- [lrw2_lyft](https://www.openstreetmap.org/user/lrw2_lyft)
+- [SpencerJaquish](https://www.openstreetmap.org/user/SpencerJaquish)
+- [Reemal_lyft](https://www.openstreetmap.org/user/Reemal_lyft)
 - [Anu_lyft](https://www.openstreetmap.org/user/Anu_lyft)
 - [SeyfuLakew_lyft](https://www.openstreetmap.org/user/SeyfuLakew_lyft)
 - [justin0206_lyft](https://www.openstreetmap.org/user/justin0206_lyft)
@@ -32,16 +42,6 @@
 - [rserezo_lyft](https://www.openstreetmap.org/user/rserezo_lyft)
 - [tmerrill_lyft](https://www.openstreetmap.org/user/tmerrill_lyft)
 - [TWilliamson_lyft](https://www.openstreetmap.org/user/TWilliamson_lyft)
-- [dlapo_lyft](https://www.openstreetmap.org/user/dlapo_lyft)
-- [nlitvinka_lyft](https://www.openstreetmap.org/user/nlitvinka_lyft)
-- [lisbet_k_lyft](https://www.openstreetmap.org/user/lisbet_k_lyft)
-- [technician_lyft](https://www.openstreetmap.org/user/technician_lyft)
-- [aburdukova_lyft](https://www.openstreetmap.org/user/aburdukova_lyft)
-- [dkaratysh_lyft](https://www.openstreetmap.org/user/dkaratysh_lyft)
-- [rdanouski_lyft](https://www.openstreetmap.org/user/rdanouski_lyft)
-- [A_Prokopova_lyft](https://www.openstreetmap.org/user/rdanouski_lyft/a_prokopova_lyft)
-
-## Past Team Members
 - [MeghanKNg](https://www.openstreetmap.org/user/MeghanKNg)
 - [Kendra R](https://www.openstreetmap.org/user/Kendra%20R)
 - [educia27](https://www.openstreetmap.org/user/educia27)
