@@ -17,7 +17,22 @@
 - [technician_lyft](https://www.openstreetmap.org/user/technician_lyft)
 - [dkaratysh_lyft](https://www.openstreetmap.org/user/dkaratysh_lyft)
 - [rdanouski_lyft](https://www.openstreetmap.org/user/rdanouski_lyft)
-- [A_Prokopova_lyft](https://www.openstreetmap.org/user/rdanouski_lyft/a_prokopova_lyft)
+- [A_Prokopova_lyft](https://www.openstreetmap.org/user/a_prokopova_lyft)
+- [YuliyaShustava_lyft](https://www.openstreetmap.org/user/YuliyaShustava_lyft)
+- [pshalyt_lyft](https://www.openstreetmap.org/user/pshalyt_lyft)
+- [akakhno_lyft](https://www.openstreetmap.org/user/akakhno_lyft)
+- [ckachan_lyft](https://www.openstreetmap.org/user/ckachan_lyft)
+- [atsarikevich_lyft](https://www.openstreetmap.org/user/atsarikevich_lyft)
+- [eisaenko_lyft](https://www.openstreetmap.org/user/eisaenko_lyft)
+- [cpligovka_lyft](https://www.openstreetmap.org/user/cpligovka_lyft)
+- [YTaulai_lyft](https://www.openstreetmap.org/user/YTaulai_lyft)
+- [mlevachova_lyft](https://www.openstreetmap.org/user/mlevachova_lyft)
+- [RShalkouski_lyft](https://www.openstreetmap.org/user/RShalkouski_lyft)
+- [vplauski_lyft](https://www.openstreetmap.org/user/vplauski_lyft)
+- [dpastayalka_lyft](https://www.openstreetmap.org/user/dpastayalka_lyft)
+- [ppliuta_lyft](https://www.openstreetmap.org/user/ppliuta_lyft)
+- [ssurko_lyft](https://www.openstreetmap.org/user/ssurko_lyft)
+- [kdunets_lyft](https://www.openstreetmap.org/user/kdunets_lyft)
 
 
 ## Past Team Members
