@@ -7,14 +7,13 @@
 ## Policy Lead
 - [SiarheiKudrashou](https://www.openstreetmap.org/user/skudrashou_lyft)
 ## Quality Control Lead
-- [dlapo_lyft](https://www.openstreetmap.org/user/dlapo_lyft)
+- [technician_lyft](https://www.openstreetmap.org/user/technician_lyft)
 ## Current Team Members
 - [adriennecowan_lyft](https://www.openstreetmap.org/user/adriennecowan_lyft)
 - [jessepearson_lyft](https://www.openstreetmap.org/user/jessepearson_lyft)
 - [OttoBisno](https://www.openstreetmap.org/user/OttoBisno)
 - [LennyPak_lyft](https://www.openstreetmap.org/user/LennyPak_lyft)
 - [lisbet_k_lyft](https://www.openstreetmap.org/user/lisbet_k_lyft)
-- [technician_lyft](https://www.openstreetmap.org/user/technician_lyft)
 - [dkaratysh_lyft](https://www.openstreetmap.org/user/dkaratysh_lyft)
 - [rdanouski_lyft](https://www.openstreetmap.org/user/rdanouski_lyft)
 - [A_Prokopova_lyft](https://www.openstreetmap.org/user/A_Prokopova_lyft)
@@ -36,6 +35,7 @@
 
 
 ## Past Team Members
+- [dlapo_lyft](https://www.openstreetmap.org/user/dlapo_lyft)
 - [lrw2_lyft](https://www.openstreetmap.org/user/lrw2_lyft)
 - [SpencerJaquish](https://www.openstreetmap.org/user/SpencerJaquish)
 - [Reemal_lyft](https://www.openstreetmap.org/user/Reemal_lyft)
