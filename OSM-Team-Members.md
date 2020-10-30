@@ -32,8 +32,17 @@
 - [ppliuta_lyft](https://www.openstreetmap.org/user/ppliuta_lyft)
 - [ssurko_lyft](https://www.openstreetmap.org/user/ssurko_lyft)
 - [kdunets_lyft](https://www.openstreetmap.org/user/kdunets_lyft)
-
-
+- [VD_lyft](https://www.openstreetmap.org/user/VD_lyft)
+- [tliakh_lyft](https://www.openstreetmap.org/user/tliakh_lyft)
+- [kmarkish_lyft](https://www.openstreetmap.org/user/kmarkish_lyft)
+- [vmishanov_lyft](https://www.openstreetmap.org/user/vmishanov_lyft)
+- [vnechaev_lyft](https://www.openstreetmap.org/user/vnechaev_lyft)
+- [mdanilau_lyft](https://www.openstreetmap.org/user/mdanilau_lyft)
+- [dlashcheuskaya_lyft](https://www.openstreetmap.org/user/dlashcheuskaya_lyft)
+- [klimovich_lyft](https://www.openstreetmap.org/user/klimovich_lyft)
+- [amakarevich_lyft](https://www.openstreetmap.org/user/amakarevich_lyft)
+- [vrynkevich_lyft](https://www.openstreetmap.org/user/vrynkevich_lyft)
+- [ksidorchyk_lyft](https://www.openstreetmap.org/user/ksidorchyk_lyft)
 ## Past Team Members
 - [dlapo_lyft](https://www.openstreetmap.org/user/dlapo_lyft)
 - [lrw2_lyft](https://www.openstreetmap.org/user/lrw2_lyft)
