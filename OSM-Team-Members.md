@@ -5,7 +5,7 @@
 ## Training Lead
 - [nlitvinka_lyft](https://www.openstreetmap.org/user/nlitvinka_lyft)
 ## Policy Lead
-- [SiarheiKudrashou](https://www.openstreetmap.org/user/skudrashou_lyft)
+- [skudrashou_lyft](https://www.openstreetmap.org/user/skudrashou_lyft)
 ## Quality Control Lead
 - [technician_lyft](https://www.openstreetmap.org/user/technician_lyft)
 ## Current Team Members
