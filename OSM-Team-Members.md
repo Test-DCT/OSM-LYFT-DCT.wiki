@@ -12,7 +12,7 @@
 ## Quality Control Lead
 - [technician_lyft](https://www.openstreetmap.org/user/technician_lyft) 
 # Main OSM contributors 
-### Quolity Control Team
+### Quality Control Team
 **Team Lead** - [technician_lyft](https://www.openstreetmap.org/user/technician_lyft) 
 - [akakhno_lyft](https://www.openstreetmap.org/user/akakhno_lyft)
 - [A_Prokopova_lyft](https://www.openstreetmap.org/user/A_Prokopova_lyft)
