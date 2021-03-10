@@ -8,9 +8,7 @@
 - [lisbet_k_lyft](https://www.openstreetmap.org/user/lisbet_k_lyft)
 - [ckachan_lyft](https://www.openstreetmap.org/user/ckachan_lyft)
 ## Policy Lead
-- [skudrashou_lyft](https://www.openstreetmap.org/user/skudrashou_lyft)
-## Quality Control Lead
-- [technician_lyft](https://www.openstreetmap.org/user/technician_lyft) 
+- [skudrashou_lyft](https://www.openstreetmap.org/user/skudrashou_lyft) 
 # Main OSM contributors 
 ### Quality Control Team
 **Team Lead** - [technician_lyft](https://www.openstreetmap.org/user/technician_lyft) 
