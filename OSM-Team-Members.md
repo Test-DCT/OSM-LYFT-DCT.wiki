@@ -22,7 +22,6 @@
 - [akakhno_lyft](https://www.openstreetmap.org/user/akakhno_lyft)
 - [ckachan_lyft](https://www.openstreetmap.org/user/ckachan_lyft)
 - [atsarikevich_lyft](https://www.openstreetmap.org/user/atsarikevich_lyft)
-- [eisaenko_lyft](https://www.openstreetmap.org/user/eisaenko_lyft)
 - [cpligovka_lyft](https://www.openstreetmap.org/user/cpligovka_lyft)
 - [YTaulai_lyft](https://www.openstreetmap.org/user/YTaulai_lyft)
 - [mlevachova_lyft](https://www.openstreetmap.org/user/mlevachova_lyft)
@@ -44,6 +43,7 @@
 - [vrynkevich_lyft](https://www.openstreetmap.org/user/vrynkevich_lyft)
 - [ksidorchyk_lyft](https://www.openstreetmap.org/user/ksidorchyk_lyft)
 ## Past Team Members
+- [eisaenko_lyft](https://www.openstreetmap.org/user/eisaenko_lyft)
 - [dlapo_lyft](https://www.openstreetmap.org/user/dlapo_lyft)
 - [lrw2_lyft](https://www.openstreetmap.org/user/lrw2_lyft)
 - [SpencerJaquish](https://www.openstreetmap.org/user/SpencerJaquish)
