@@ -20,6 +20,7 @@
 - [rdanouski_lyft](https://www.openstreetmap.org/user/rdanouski_lyft)
 - [YTaulai_lyft](https://www.openstreetmap.org/user/YTaulai_lyft)
 - [YuliyaShustava_lyft](https://www.openstreetmap.org/user/YuliyaShustava_lyft)
+- [pmarkina_lyft](https://www.openstreetmap.org/user/pmarkina_lyft)
 ### Detective Team
 **Team Lead** - [pshalyt_lyft](https://www.openstreetmap.org/user/pshalyt_lyft)
 - [dkaratysh_lyft](https://www.openstreetmap.org/user/dkaratysh_lyft)
@@ -51,7 +52,6 @@
 - [akuksouski_lyft](https://www.openstreetmap.org/user/akuksouski_lyft)
 - [abuko_lyft](https://www.openstreetmap.org/user/abuko_lyft)
 - [hnikalayenka_lyft](https://www.openstreetmap.org/user/hnikalayenka_lyft)
-- [pmarkina_lyft](https://www.openstreetmap.org/user/pmarkina_lyft)
 - [rdanilau_lyft](https://www.openstreetmap.org/user/rdanilau_lyft)
 - [smikhnouski_lyft](https://www.openstreetmap.org/user/smikhnouski_lyft)
 - [akurpatau_lyft](https://www.openstreetmap.org/user/akurpatau_lyft)
