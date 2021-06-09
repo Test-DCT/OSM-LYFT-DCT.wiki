@@ -73,6 +73,8 @@
 - [mkonan_lyft](https://www.openstreetmap.org/user/mkonan_lyft)
 - [mpatsevich_lyft](https://www.openstreetmap.org/user/mpatsevich_lyft)
 - [mkazlou_lyft](https://www.openstreetmap.org/user/mkazlou_lyft)
+- [avoevodov_lyft](https://www.openstreetmap.org/user/avoevodov_lyft)
+- [mtsyunel_lyft](https://www.openstreetmap.org/user/mtsyunel_lyft)
 ## Past Team Members
 - [eisaenko_lyft](https://www.openstreetmap.org/user/eisaenko_lyft)
 - [dlapo_lyft](https://www.openstreetmap.org/user/dlapo_lyft)
