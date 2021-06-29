@@ -15,7 +15,6 @@
 - [akakhno_lyft](https://www.openstreetmap.org/user/akakhno_lyft)
 - [A_Prokopova_lyft](https://www.openstreetmap.org/user/A_Prokopova_lyft)
 - [amakarevich_lyft](https://www.openstreetmap.org/user/amakarevich_lyft)
-- [cpligovka_lyft](https://www.openstreetmap.org/user/cpligovka_lyft)
 - [kmarkish_lyft](https://www.openstreetmap.org/user/kmarkish_lyft)
 - [rdanouski_lyft](https://www.openstreetmap.org/user/rdanouski_lyft)
 - [YuliyaShustava_lyft](https://www.openstreetmap.org/user/YuliyaShustava_lyft)
@@ -76,6 +75,7 @@
 - [avoevodov_lyft](https://www.openstreetmap.org/user/avoevodov_lyft)
 - [mtsyunel_lyft](https://www.openstreetmap.org/user/mtsyunel_lyft)
 ## Past Team Members
+- [cpligovka_lyft](https://www.openstreetmap.org/user/cpligovka_lyft)
 - [eisaenko_lyft](https://www.openstreetmap.org/user/eisaenko_lyft)
 - [dlapo_lyft](https://www.openstreetmap.org/user/dlapo_lyft)
 - [lrw2_lyft](https://www.openstreetmap.org/user/lrw2_lyft)
