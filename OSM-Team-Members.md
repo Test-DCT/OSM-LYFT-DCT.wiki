@@ -21,6 +21,7 @@
 - [pmarkina_lyft](https://www.openstreetmap.org/user/pmarkina_lyft)
 - [akuksouski_lyft](https://www.openstreetmap.org/user/akuksouski_lyft)
 - [YTaulai_lyft](https://www.openstreetmap.org/user/YTaulai_lyft)
+- [vrynkevich_lyft](https://www.openstreetmap.org/user/vrynkevich_lyft)
 ### Detective Team
 **Team Lead** - [pshalyt_lyft](https://www.openstreetmap.org/user/pshalyt_lyft)
 - [dkaratysh_lyft](https://www.openstreetmap.org/user/dkaratysh_lyft)
@@ -48,7 +49,6 @@
 - [vmishanov_lyft](https://www.openstreetmap.org/user/vmishanov_lyft)
 - [LennyPak_lyft](https://www.openstreetmap.org/user/LennyPak_lyft)
 - [mdanilau_lyft](https://www.openstreetmap.org/user/mdanilau_lyft)
-- [vrynkevich_lyft](https://www.openstreetmap.org/user/vrynkevich_lyft)
 - [ksidorchyk_lyft](https://www.openstreetmap.org/user/ksidorchyk_lyft)
 - [nknysh_lyft](https://www.openstreetmap.org/user/nknysh_lyft)
 - [abuko_lyft](https://www.openstreetmap.org/user/abuko_lyft)
@@ -57,7 +57,6 @@
 - [smikhnouski_lyft](https://www.openstreetmap.org/user/smikhnouski_lyft)
 - [akurpatau_lyft](https://www.openstreetmap.org/user/akurpatau_lyft)
 - [aliashkou_lyft](https://www.openstreetmap.org/user/aliashkou_lyft)
-- [akomar_lyft](https://www.openstreetmap.org/user/akomar_lyft)
 - [ishlapak_lyft](https://www.openstreetmap.org/user/ishlapak_lyft)
 - [nlitvinava_lyft](https://www.openstreetmap.org/user/nlitvinava_lyft)
 - [ssalauyou_lyft](https://www.openstreetmap.org/user/ssalauyou_lyft)
@@ -75,6 +74,7 @@
 - [avoevodov_lyft](https://www.openstreetmap.org/user/avoevodov_lyft)
 - [mtsyunel_lyft](https://www.openstreetmap.org/user/mtsyunel_lyft)
 ## Past Team Members
+- [akomar_lyft](https://www.openstreetmap.org/user/akomar_lyft)
 - [cpligovka_lyft](https://www.openstreetmap.org/user/cpligovka_lyft)
 - [eisaenko_lyft](https://www.openstreetmap.org/user/eisaenko_lyft)
 - [dlapo_lyft](https://www.openstreetmap.org/user/dlapo_lyft)
