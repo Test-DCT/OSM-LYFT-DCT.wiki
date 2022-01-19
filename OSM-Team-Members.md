@@ -2,13 +2,6 @@
 ## OSM Team Leads
 - [alexkaz](https://www.openstreetmap.org/user/alexkaz)
 - [aburdukova_lyft](https://www.openstreetmap.org/user/aburdukova_lyft/)
-## Training Team 
-**Team Lead** - [nlitvinka_lyft](https://www.openstreetmap.org/user/nlitvinka_lyft)
-- [mlevachova_lyft](https://www.openstreetmap.org/user/mlevachova_lyft)
-- [lisbet_k_lyft](https://www.openstreetmap.org/user/lisbet_k_lyft)
-- [ckachan_lyft](https://www.openstreetmap.org/user/ckachan_lyft)
-## Policy Lead
-- [skudrashou_lyft](https://www.openstreetmap.org/user/skudrashou_lyft) 
 # Main OSM contributors 
 ### Quality Control Team
 **Team Lead** - [technician_lyft](https://www.openstreetmap.org/user/technician_lyft) 
@@ -22,9 +15,18 @@
 - [akuksouski_lyft](https://www.openstreetmap.org/user/akuksouski_lyft)
 - [vrynkevich_lyft](https://www.openstreetmap.org/user/vrynkevich_lyft)
 - [smikhnouski_lyft](https://www.openstreetmap.org/user/smikhnouski_lyft)
-
-### Detective Team
-**Team Lead** - [pshalyt_lyft](https://www.openstreetmap.org/user/pshalyt_lyft)
+# Current Team Members
+- [nlitvinka_lyft](https://www.openstreetmap.org/user/nlitvinka_lyft)
+- [mlevachova_lyft](https://www.openstreetmap.org/user/mlevachova_lyft)
+- [lisbet_k_lyft](https://www.openstreetmap.org/user/lisbet_k_lyft)
+- [ckachan_lyft](https://www.openstreetmap.org/user/ckachan_lyft)
+- [skudrashou_lyft](https://www.openstreetmap.org/user/skudrashou_lyft)
+- [nlitvinava_lyft](https://www.openstreetmap.org/user/nlitvinava_lyft)
+- [dlashcheuskaya_lyft](https://www.openstreetmap.org/user/dlashcheuskaya_lyft)
+- [dpastayalka_lyft](https://www.openstreetmap.org/user/dpastayalka_lyft)
+- [klimovich_lyft](https://www.openstreetmap.org/user/klimovich_lyft)
+- [kdunets_lyft](https://www.openstreetmap.org/user/kdunets_lyft) 
+- [pshalyt_lyft](https://www.openstreetmap.org/user/pshalyt_lyft)
 - [dkaratysh_lyft](https://www.openstreetmap.org/user/dkaratysh_lyft)
 - [ppliuta_lyft](https://www.openstreetmap.org/user/ppliuta_lyft)
 - [RShalkouski_lyft](https://www.openstreetmap.org/user/RShalkouski_lyft)
@@ -35,14 +37,10 @@
 - [alabik_lyft](https://www.openstreetmap.org/user/alabik_lyft)
 - [ssurko_lyft](https://www.openstreetmap.org/user/ssurko_lyft)
 - [VD_lyft](https://www.openstreetmap.org/user/VD_lyft)
-### Pilot Team
-**Team Lead** - [skudrashou_lyft](https://www.openstreetmap.org/user/skudrashou_lyft)
-- [nlitvinava_lyft](https://www.openstreetmap.org/user/nlitvinava_lyft)
-- [dlashcheuskaya_lyft](https://www.openstreetmap.org/user/dlashcheuskaya_lyft)
-- [dpastayalka_lyft](https://www.openstreetmap.org/user/dpastayalka_lyft)
-- [klimovich_lyft](https://www.openstreetmap.org/user/klimovich_lyft)
-- [kdunets_lyft](https://www.openstreetmap.org/user/kdunets_lyft)
-# Current Team Members
+- [nlitvinka_lyft](https://www.openstreetmap.org/user/nlitvinka_lyft)
+- [mlevachova_lyft](https://www.openstreetmap.org/user/mlevachova_lyft)
+- [lisbet_k_lyft](https://www.openstreetmap.org/user/lisbet_k_lyft)
+- [ckachan_lyft](https://www.openstreetmap.org/user/ckachan_lyft)
 - [rlialkova_lyft](https://www.openstreetmap.org/user/rlialkova_lyft)
 - [vgnedko_lyft](https://www.openstreetmap.org/user/vgnedko_lyft)
 - [vrahouski_lyft](https://www.openstreetmap.org/user/vrahouski_lyft)
