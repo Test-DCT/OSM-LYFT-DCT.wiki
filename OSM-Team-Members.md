@@ -3,6 +3,7 @@
 - [aburdukova_lyft](https://www.openstreetmap.org/user/aburdukova_lyft/)
 - [skudrashou_lyft](https://www.openstreetmap.org/user/skudrashou_lyft/)
 - [technician_lyft](https://www.openstreetmap.org/user/technician_lyft/) 
+- [OttoBisno](https://www.openstreetmap.org/user/OttoBisno)
 # Main OSM contributors 
 ### Quality Control Team
 - [akakhno_lyft](https://www.openstreetmap.org/user/akakhno_lyft)
@@ -15,6 +16,8 @@
 - [akuksouski_lyft](https://www.openstreetmap.org/user/akuksouski_lyft)
 - [vrynkevich_lyft](https://www.openstreetmap.org/user/vrynkevich_lyft)
 - [smikhnouski_lyft](https://www.openstreetmap.org/user/smikhnouski_lyft)
+- [lrysiukevich_lyft](https://www.openstreetmap.org/user/lrysiukevich_lyft)
+- [atsialiak_lyft](https://www.openstreetmap.org/user/atsialiak_lyft)
 # Current Team Members
 - [nlitvinka_lyft](https://www.openstreetmap.org/user/nlitvinka_lyft)
 - [lisbet_k_lyft](https://www.openstreetmap.org/user/lisbet_k_lyft)
@@ -54,10 +57,8 @@
 - [atsetsiannikava_lyft](https://www.openstreetmap.org/user/atsetsiannikava_lyft)
 - [nvarabyeuski_lyft](https://www.openstreetmap.org/user/nvarabyeuski_lyft)
 - [mhanich_lyft](https://www.openstreetmap.org/user/mhanich_lyft)
-- [lrysiukevich_lyft](https://www.openstreetmap.org/user/lrysiukevich_lyft)
 - [izhukavets_lyft](https://www.openstreetmap.org/user/izhukavets_lyft)
 - [ahaponenka_lyft](https://www.openstreetmap.org/user/ahaponenka_lyft)
-- [OttoBisno](https://www.openstreetmap.org/user/OttoBisno)
 - [YTaulai_lyft](https://www.openstreetmap.org/user/YTaulai_lyft)
 - [nshymbaliova_lyft](https://www.openstreetmap.org/user/nshymbaliova_lyft)
 - [vmishanov_lyft](https://www.openstreetmap.org/user/vmishanov_lyft)
@@ -75,7 +76,6 @@
 - [thamidau_lyft](https://www.openstreetmap.org/user/thamidau_lyft)
 - [ivulina_lyft](https://www.openstreetmap.org/user/ivulina_lyft)
 - [Aliaksei Abazovik](https://www.openstreetmap.org/user/Aliaksei%20Abazovik)
-- [atsialiak_lyft](https://www.openstreetmap.org/user/atsialiak_lyft)
 - [akulak_lyft](https://www.openstreetmap.org/user/akulak_lyft)
 - [ifedartsova_lyft](https://www.openstreetmap.org/user/ifedartsova_lyft)
 - [mkonan_lyft](https://www.openstreetmap.org/user/mkonan_lyft)
