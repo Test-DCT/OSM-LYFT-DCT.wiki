@@ -14,4 +14,4 @@
 - Aerial Imagery
 - [Bing StreetSide](https://www.bing.com/maps)
 - [Mapillary](https://www.mapillary.com/)
-- Proprietary Street level when necessary
+- [Proprietary sources](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Evideces.md)
