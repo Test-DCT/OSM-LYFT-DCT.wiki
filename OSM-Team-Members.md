@@ -3,21 +3,22 @@
 - [aburdukova_lyft](https://www.openstreetmap.org/user/aburdukova_lyft/)
 - [skudrashou_lyft](https://www.openstreetmap.org/user/skudrashou_lyft/)
 - [technician_lyft](https://www.openstreetmap.org/user/technician_lyft/) 
-- [OttoBisno](https://www.openstreetmap.org/user/OttoBisno)
 # Main OSM contributors 
 ### Quality Control Team
 - [akakhno_lyft](https://www.openstreetmap.org/user/akakhno_lyft)
 - [A_Prokopova_lyft](https://www.openstreetmap.org/user/A_Prokopova_lyft)
 - [amakarevich_lyft](https://www.openstreetmap.org/user/amakarevich_lyft)
 - [kmarkish_lyft](https://www.openstreetmap.org/user/kmarkish_lyft)
-- [rdanouski_lyft](https://www.openstreetmap.org/user/rdanouski_lyft)
+- [Emey_lyft](https://www.openstreetmap.org/user/Emey_lyft)
 - [YuliyaShustava_lyft](https://www.openstreetmap.org/user/YuliyaShustava_lyft)
 - [pmarkina_lyft](https://www.openstreetmap.org/user/pmarkina_lyft)
 - [akuksouski_lyft](https://www.openstreetmap.org/user/akuksouski_lyft)
 - [vrynkevich_lyft](https://www.openstreetmap.org/user/vrynkevich_lyft)
 - [smikhnouski_lyft](https://www.openstreetmap.org/user/smikhnouski_lyft)
-- [lrysiukevich_lyft](https://www.openstreetmap.org/user/lrysiukevich_lyft)
 - [atsialiak_lyft](https://www.openstreetmap.org/user/atsialiak_lyft)
+- [mpatsevich_lyft](https://www.openstreetmap.org/user/mpatsevich_lyft)
+- [lrysiukevich_lyft](https://www.openstreetmap.org/user/lrysiukevich_lyft)
+
 # Current Team Members
 - [nlitvinka_lyft](https://www.openstreetmap.org/user/nlitvinka_lyft)
 - [lisbet_k_lyft](https://www.openstreetmap.org/user/lisbet_k_lyft)
@@ -79,10 +80,10 @@
 - [akulak_lyft](https://www.openstreetmap.org/user/akulak_lyft)
 - [ifedartsova_lyft](https://www.openstreetmap.org/user/ifedartsova_lyft)
 - [mkonan_lyft](https://www.openstreetmap.org/user/mkonan_lyft)
-- [mpatsevich_lyft](https://www.openstreetmap.org/user/mpatsevich_lyft)
 - [avoevodov_lyft](https://www.openstreetmap.org/user/avoevodov_lyft)
 
 ## Past Team Members
+- [OttoBisno](https://www.openstreetmap.org/user/OttoBisno)
 - [vnechaev_lyft](https://www.openstreetmap.org/user/vnechaev_lyft)
 - [mkazlou_lyft](https://www.openstreetmap.org/user/mkazlou_lyft)
 - [mtsyunel_lyft](https://www.openstreetmap.org/user/mtsyunel_lyft)
