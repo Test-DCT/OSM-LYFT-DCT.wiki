@@ -1,6 +1,5 @@
 # Lyft Mapping Team OSM ID’s
 ## OSM Team Leads
-- [aburdukova_lyft](https://www.openstreetmap.org/user/aburdukova_lyft/)
 - [skudrashou_lyft](https://www.openstreetmap.org/user/skudrashou_lyft/)
 - [technician_lyft](https://www.openstreetmap.org/user/technician_lyft/) 
 # Main OSM contributors 
