@@ -14,4 +14,4 @@
 - Aerial Imagery
 - [Bing StreetSide](https://www.bing.com/maps)
 - [Mapillary](https://www.mapillary.com/)
-- [Proprietary sources](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Proprietary%20sources.md)
+- [Lyft-owned data (ex.Proprietary sources)](https://github.com/Test-DCT/OSM-LYFT-DCT/blob/1beae15649f43e0bef043fc0ef3950d7cbfdc867/osmtrainingmaterialsfeatures/Lyft-owned%20sources%20(ex.%20proprietary%20sources).md)
