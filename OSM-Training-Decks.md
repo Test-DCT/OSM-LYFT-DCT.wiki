@@ -13,7 +13,7 @@
 - [Traffic Lights](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Traffic%20Lights.pdf) 
 
 # OSM Feature Training Decks on a Subject 
-- [Exit & Destination Signs](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Exit%20%26%20Destination%20Signs.pdf) 
+- [Exit & Destination Signs](https://github.com/Test-DCT/OSM-LYFT-DCT/blob/2f21e65b11637f14131261ce7b7052f23852610c/osmtrainingmaterialsfeatures/Exit%20and%20Destination%20%20Signs_upd.pdf) 
 - [Turn Restrictions](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Turn%20Restrictions%20.pdf) 
 
 # OSM Tool Training Decks 
