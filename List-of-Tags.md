@@ -101,12 +101,8 @@
 - oneway = no 
 - junction:ref = *
 - destination = *
+- destination:lanes = *
 - destination:street = *
 - destination:street:to = *
 - destination:ref = *
 - destination:ref:to = *
-
-
-
-
-
