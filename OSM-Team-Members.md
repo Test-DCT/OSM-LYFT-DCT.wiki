@@ -89,6 +89,7 @@
 - [pgruk_lyft](https://www.openstreetmap.org/user/pgruk_lyft)
 - [ehruzdzina_lyft](https://www.openstreetmap.org/user/ehruzdzina_lyft)
 - [akanina_lyft](https://www.openstreetmap.org/user/akanina_lyft)
+- [Khrushchova_lyft](https://www.openstreetmap.org/user/Khrushchova_lyft)
 
 ## Past Team Members
 - [OttoBisno](https://www.openstreetmap.org/user/OttoBisno)
