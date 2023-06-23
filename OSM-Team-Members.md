@@ -4,7 +4,7 @@
 - [technician_lyft](https://www.openstreetmap.org/user/technician_lyft/) 
 # Main OSM contributors 
 ### Quality Control Team
-- [akakhno_lyft](https://www.openstreetmap.org/user/akakhno_lyft)
+- [ashybko_lyft](https://www.openstreetmap.org/user/ashybko_lyft)
 - [A_Prokopova_lyft](https://www.openstreetmap.org/user/A_Prokopova_lyft)
 - [amakarevich_lyft](https://www.openstreetmap.org/user/amakarevich_lyft)
 - [kmarkish_lyft](https://www.openstreetmap.org/user/kmarkish_lyft)
