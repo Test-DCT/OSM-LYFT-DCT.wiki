@@ -17,6 +17,10 @@
 - [atsialiak_lyft](https://www.openstreetmap.org/user/atsialiak_lyft)
 - [mpatsevich_lyft](https://www.openstreetmap.org/user/mpatsevich_lyft)
 - [lrysiukevich_lyft](https://www.openstreetmap.org/user/lrysiukevich_lyft)
+- [konstantink_lyft](https://www.openstreetmap.org/user/konstantink_lyft)
+- [akruk_lyft](https://www.openstreetmap.org/user/akruk_lyft)
+- [skumarchandela_lyft](https://www.openstreetmap.org/user/skumarchandela_lyft)
+- [subham_lyft](https://www.openstreetmap.org/user/subham_lyft)
 
 # Current Team Members
 - [lisbet_k_lyft](https://www.openstreetmap.org/user/lisbet_k_lyft)
