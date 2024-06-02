@@ -14,7 +14,7 @@
 
 # OSM Feature Training Decks on a Subject 
 - [Exit & Destination Signs](https://github.com/Test-DCT/OSM-LYFT-DCT/blob/900b62fb497510de2c3b5c883a7b4e5cfaa30c31/osmtrainingmaterialsfeatures/Destination_Signs_upd.pdf) 
-- [Turn Restrictions](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Turn%20Restrictions%20.pdf) 
+- [Turn Restrictions](https://github.com/Test-DCT/OSM-LYFT-DCT/blob/8eaf6e099d9b7f34666fa69a79d9f867f97367d8/osmtrainingmaterialsfeatures/Turn%20Restrictions%20Policy.pdf) 
 
 # OSM Tool Training Decks 
 - [Basics of OSM iD Editor](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialspdfstools/Basics%20OSM%20iD%20Editor.pdf) 
