@@ -39,8 +39,6 @@
 - cycleway:left = shared_lane
 ### Shared cycle, and bus lanes
 - cycleway = shared_busway
-### Advanced stop lanes
-- cycleway = asl
 ### Designated cycle lanes
 - bicycle:lanes = *
 - bicycle:lanes:forward = * | * | *
@@ -101,7 +99,6 @@
 - oneway = no 
 - junction:ref = *
 - destination = *
-- destination:lanes = *
 - destination:street = *
 - destination:street:to = *
 - destination:ref = *
