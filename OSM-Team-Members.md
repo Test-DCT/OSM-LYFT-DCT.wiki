@@ -18,6 +18,11 @@
 - [konstantink_lyft](https://www.openstreetmap.org/user/konstantink_lyft)
 - [skumarchandela_lyft](https://www.openstreetmap.org/user/skumarchandela_lyft)
 - [subham_lyft](https://www.openstreetmap.org/user/subham_lyft)
+- [sbedwal_Lyft](https://www.openstreetmap.org/user/sbedwal_Lyft)
+- [sarya_Lyft](https://www.openstreetmap.org/user/sarya_Lyft)
+- [grawat_Lyft](https://www.openstreetmap.org/user/grawat_Lyft)
+- [amitshrivastava_lyft](https://www.openstreetmap.org/user/amitshrivastava_lyft)
+- [Lkumar_lyft](https://www.openstreetmap.org/user/Lkumar_lyft)
 
 ## Current Team Members
 
