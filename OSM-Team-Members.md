@@ -23,6 +23,7 @@
 - [grawat_Lyft](https://www.openstreetmap.org/user/grawat_Lyft)
 - [amitshrivastava_lyft](https://www.openstreetmap.org/user/amitshrivastava_lyft)
 - [Lkumar_lyft](https://www.openstreetmap.org/user/Lkumar_lyft)
+- [rsitoni_Lyft](https://www.openstreetmap.org/user/rsitoni_Lyft)
 
 ## Current Team Members
 
