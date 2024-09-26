@@ -53,6 +53,7 @@
 - [inichiporkov_lyft](https://www.openstreetmap.org/user/inichiporkov_lyft)
 - [Khrushchova_lyft](https://www.openstreetmap.org/user/Khrushchova_lyft)
 - [melaniya_lyft](https://www.openstreetmap.org/user/melaniya_lyft)
+- [nshymbaliova_lyft](https://www.openstreetmap.org/user/nshymbaliova_lyft)
 
 ### Past Team Members
 - [OttoBisno](https://www.openstreetmap.org/user/OttoBisno)
@@ -123,7 +124,6 @@
 - [eugeniab_lyft](https://www.openstreetmap.org/user/eugeniab_lyft)
 - [emalysheva_lyft](https://www.openstreetmap.org/user/emalysheva_lyft)
 - [eastapovich_lyft](https://www.openstreetmap.org/user/eastapovich_lyft)
-- [nshymbaliova_lyft](https://www.openstreetmap.org/user/nshymbaliova_lyft)
 - [abuko_lyft](https://www.openstreetmap.org/user/abuko_lyft)
 - [Emey_lyft](https://www.openstreetmap.org/user/Emey_lyft)
 - [ashybko_lyft](https://www.openstreetmap.org/user/ashybko_lyft)
