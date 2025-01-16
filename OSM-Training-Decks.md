@@ -6,7 +6,6 @@
 - [Speed Limits](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Speed%20Limits%20.pdf) 
 - [Parking Lanes](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Parking%20Lanes.pdf) 
 - [Bike Lanes](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Bike%20Lanes.pdf) 
-- [Busways](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Busways.pdf) 
 - [Crosswalks](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Crossings.pdf) 
 - [Stop Sign](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Stop%20Signs.pdf) 
 - [Traffic Calming](https://github.com/OSM-DCT-Lyft/US/blob/master/osmtrainingmaterialsfeatures/Traffic%20Calmings.pdf) 
