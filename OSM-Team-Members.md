@@ -1,21 +1,15 @@
 # Lyft Mapping Team OSM ID’s
 ## OSM Team Leads
 
-- [skudrashou_lyft](https://www.openstreetmap.org/user/skudrashou_lyft/)
 - [technician_lyft](https://www.openstreetmap.org/user/technician_lyft/) 
+- [amakarevich_lyft](https://www.openstreetmap.org/user/amakarevich_lyft)
+
 
 # Main OSM contributors 
 ## Quality Control Team
-
-- [A_Prokopova_lyft](https://www.openstreetmap.org/user/A_Prokopova_lyft)
-- [amakarevich_lyft](https://www.openstreetmap.org/user/amakarevich_lyft)
-- [kmarkish_lyft](https://www.openstreetmap.org/user/kmarkish_lyft)
-- [YuliyaShustava_lyft](https://www.openstreetmap.org/user/YuliyaShustava_lyft)
-- [akuksouski_lyft](https://www.openstreetmap.org/user/akuksouski_lyft)
-- [vrynkevich_lyft](https://www.openstreetmap.org/user/vrynkevich_lyft)
-- [smikhnouski_lyft](https://www.openstreetmap.org/user/smikhnouski_lyft)
-- [mpatsevich_lyft](https://www.openstreetmap.org/user/mpatsevich_lyft)
-- [konstantink_lyft](https://www.openstreetmap.org/user/konstantink_lyft)
+- [carlosguerrero_lyft](https://www.openstreetmap.org/user/carlosguerrero_lyft)
+- [oscarm_lyft](https://www.openstreetmap.org/user/oscarm_lyft)
+- [cynthiayustis_lyft](https://www.openstreetmap.org/user/cynthiayustis_lyft)
 - [skumarchandela_lyft](https://www.openstreetmap.org/user/skumarchandela_lyft)
 - [subham_lyft](https://www.openstreetmap.org/user/subham_lyft)
 - [sbedwal_Lyft](https://www.openstreetmap.org/user/sbedwal_Lyft)
@@ -25,8 +19,16 @@
 - [Lkumar_lyft](https://www.openstreetmap.org/user/Lkumar_lyft)
 - [rsitoni_Lyft](https://www.openstreetmap.org/user/rsitoni_Lyft)
 
-## Current Team Members
-
+### Past Team Members
+- [A_Prokopova_lyft](https://www.openstreetmap.org/user/A_Prokopova_lyft)
+- [kmarkish_lyft](https://www.openstreetmap.org/user/kmarkish_lyft)
+- [YuliyaShustava_lyft](https://www.openstreetmap.org/user/YuliyaShustava_lyft)
+- [akuksouski_lyft](https://www.openstreetmap.org/user/akuksouski_lyft)
+- [vrynkevich_lyft](https://www.openstreetmap.org/user/vrynkevich_lyft)
+- [smikhnouski_lyft](https://www.openstreetmap.org/user/smikhnouski_lyft)
+- [mpatsevich_lyft](https://www.openstreetmap.org/user/mpatsevich_lyft)
+- [konstantink_lyft](https://www.openstreetmap.org/user/konstantink_lyft)
+- [skudrashou_lyft](https://www.openstreetmap.org/user/skudrashou_lyft/)
 - [ckachan_lyft](https://www.openstreetmap.org/user/ckachan_lyft)
 - [isankevich_lyft](https://www.openstreetmap.org/user/isankevich_lyft)
 - [dchychko_lyft](https://www.openstreetmap.org/user/dchychko_lyft)
@@ -60,8 +62,10 @@
 - [Khrushchova_lyft](https://www.openstreetmap.org/user/Khrushchova_lyft)
 - [melaniya_lyft](https://www.openstreetmap.org/user/melaniya_lyft)
 - [nshymbaliova_lyft](https://www.openstreetmap.org/user/nshymbaliova_lyft)
-
-### Past Team Members
+- [ihorkovtun_lyft](https://www.openstreetmap.org/user/ihorkovtun_lyft)
+- [amalakhova_lyft](https://www.openstreetmap.org/user/amalakhova_lyft)
+- [melaniya_lyft](https://www.openstreetmap.org/user/melaniya_lyft)
+- [elmira_lyft](https://www.openstreetmap.org/user/elmira_lyft)
 - [OttoBisno](https://www.openstreetmap.org/user/OttoBisno)
 - [vnechaev_lyft](https://www.openstreetmap.org/user/vnechaev_lyft)
 - [mkazlou_lyft](https://www.openstreetmap.org/user/mkazlou_lyft)
